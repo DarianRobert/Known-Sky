@@ -1,6 +1,6 @@
 # Known Sky
 
-Known Sky is an offline Windows study atlas built with C#, .NET 10 and WPF. It turns subjects into galaxies, topics into stars and planets, and related concepts into paths you can follow. Darian Robert designed the study experience and directed the AI-assisted implementation.
+I designed Known Sky to see how the topics in my C# and Java handbook fit together. In the app, subjects appear as galaxies and topics as stars or planets. Open a topic to read notes, mark up a diagram or practise a recall question. Known Sky runs offline on Windows and uses C#, .NET 10 and WPF.
 
 [Download Known Sky for Windows x64](https://github.com/DarianRobert/Known-Sky/releases/download/v1.5.1/Known_Sky_Windows_x64.zip) · [View releases](https://github.com/DarianRobert/Known-Sky/releases) · [Portfolio](https://darianrobert.github.io/#known-sky-title)
 
